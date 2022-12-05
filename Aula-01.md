@@ -2,6 +2,7 @@
 
 Toast é um aviso simples sobre uma determinada atividade ou simplesmente uma mensagem de interação com o usuário. Seus parâmetros básicos são:
 
+![](https://i.ibb.co/wY3ZtNc/02.png)
 * Contexto do APP
 * O Texto a ser exibido
 * Duração da exibição
@@ -10,7 +11,11 @@ A documentação do Kotlin recomenda que:
 
 1. Se o APP estiver em primeiro plano, recorrer ao _snackbar_, que possuem uma gama maior de recursos acionáveis que proporcionam uma experiência melhor ao usuário
 
-2. Se o APP estiver em uma segudna tela, talvez o melhor recurso seja uma _notificação_.
+2. Se o APP estiver em uma segunda tela, talvez o melhor recurso seja uma _notificação_.
+
+
+***
+
 
 ###  Step 1. Criando seu projeto!
 
